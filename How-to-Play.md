@@ -6,7 +6,7 @@ Your aim is to find your opponent and defeat them before they defeat you. First,
 
 The four boxes set how much food, how many teleports, weapons and shields are scattered through the caves. Click a box with Select to increase it and with Adjust to decrease it. The starting values suit an average game.
 
-The buttons along the bottom:
+The **Keys** button, below the boxes, opens the [Keys screen](#choosing-your-own-keys). The buttons along the bottom:
 
 | Button | What it does |
 | --- | --- |
@@ -30,6 +30,8 @@ To the right of each half is a status panel:
 
 ## Controls
 
+These are the standard keys:
+
 | Player 1 (top) | Action | Player 2 (bottom) |
 | :---: | :---: | :---: |
 | Z | Left | B or Keypad 1 |
@@ -40,7 +42,7 @@ To the right of each half is a status panel:
 
 | Key | During a game |
 | :---: | --- |
-| S / Q | Sound on / off |
+| Q | Quiet: sound off, and on again |
 | Delete | Pause |
 | Copy | Carry on after a pause |
 | Tab | Return to the main menu |
@@ -48,6 +50,20 @@ To the right of each half is a status panel:
 Tab asks first, because the game can't be gone back to: press Y to leave or N to carry on. Clicking **Play** again starts a new game.
 
 ![The question Tab asks: Return to the menu? Y - Yes, N - No](https://raw.githubusercontent.com/sassquad/cavern-duel/main/docs/images/tab-question.png)
+
+## Choosing your own keys
+
+![The Keys screen, with each player's keys and the Change keys, Standard keys and Back to menu buttons](https://raw.githubusercontent.com/sassquad/cavern-duel/main/docs/images/keys.png)
+
+Click **Keys** on the main menu. The Keys screen shows both players' keys, with three buttons:
+
+- **Change keys:** player 1, then player 2, presses a key for left, right, up, down and fire in turn. A box shows whose turn it is. Press Tab to cancel and keep the keys you had.
+- **Standard keys:** puts back the keys in the table above.
+- **Back to menu.**
+
+Q, Tab, Delete, Copy, Escape and F12 do other jobs, so they can't be chosen, and no key can be used twice. Shift, Ctrl and Alt can be chosen, and the left and right ones count as different keys. S is free, so WASD works.
+
+Your keys are kept for next time, in RISC OS's Choices folder (`CavernDuel.Keys`), or inside `!CavenDuel` on a system without one. If they can't be saved, for example on a read-only disc, they last until you leave the game, and the screen says so. In a [network game](Network-Play), each player uses the keys chosen on their own machine.
 
 ## What you'll find
 

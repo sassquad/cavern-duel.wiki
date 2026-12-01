@@ -2,6 +2,13 @@ Releases from 1.40 onwards are on the [releases page](https://github.com/sassqua
 
 ## The game
 
+### 1.44 (1 December 2026)
+
+- Choose your own keys: click Keys on the main menu, then Change keys, and each player presses their five keys in turn. They're kept for next time. See [Choosing your own keys](How-to-Play#choosing-your-own-keys).
+- Q switches the sound off and on again (Quiet). S no longer does anything, so it can be chosen as a key, for WASD.
+- When the sound comes back on, it no longer plays a sound held while the game was quiet. The sound also comes back on when you leave the game with Quiet on.
+- Can play network games with 1.43.
+
 ### 1.43 (30 November 2026)
 
 - Caves without walls all round their edge can be played: the edge of the cave stops players and their shots, as a wall does. Walking or firing off the edge used to return to the desktop.

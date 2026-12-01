@@ -31,6 +31,10 @@ Rooms close if nobody joins within 15 minutes, so the host may need to click Hos
 
 Cave files are file type &022. The help in both `!CavenDuel` and `!CavernEd` explains how to change it to a type of your choice, which means editing their sprites, `!Boot`, `!Run` and BASIC files.
 
+## My keys weren't kept
+
+If the Keys screen said the keys couldn't be saved, the game couldn't write to your Choices folder, or to `!CavenDuel` on a system without one. On a system without Choices, that happens when `!CavenDuel` is on a locked or read-only disc, such as a write-protected floppy. Copy `!CavenDuel` to your hard disc and choose the keys again. See [Choosing your own keys](How-to-Play#choosing-your-own-keys).
+
 ## The game is letterboxed, too small or too big
 
 See [[Screen Modes]].
