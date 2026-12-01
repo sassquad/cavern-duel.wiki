@@ -55,4 +55,10 @@ Shots stop at both kinds of teleport.
 
 There's only one of each: placing a player again moves it. A player can only be placed on a plain grey path square, and not on the other player; anywhere else, the editor beeps. Both players must be placed before a cave can be saved.
 
-The editor's help also mentions a Draw file called **Icons**, showing every icon. It's in the `app` folder of the [source repository](https://github.com/sassquad/cavern-duel/tree/main/app), but not in the release downloads.
+## The Icons Draw file
+
+The game comes with a Draw file called **Icons**, next to `!CavenDuel` and `!CavernEd`. It shows the items, teleports, weapons and special squares, as they look in the game, with what each one does. Double-click it to open it in Draw.
+
+![The Icons Draw file: Cavern Duel Game Icons, listing each item, teleport, weapon and special square with its sprite and purpose](images/icons-drawfile.png)
+
+Its "Blue block" is the purple path in the editor, and its "Null space" is the null path.

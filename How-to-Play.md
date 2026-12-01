@@ -67,13 +67,21 @@ Your keys are kept for next time, in RISC OS's Choices folder (`CavernDuel.Keys`
 
 ## What you'll find
 
-**Weapons.** Picking up a weapon drops the one you had in its place. Weapons can be thrown, fired or brandished, and some are much better than others. Finding out which is part of the game.
+**Weapons.** Picking up a weapon drops the one you had in its place. Weapons can be thrown, fired or brandished, and some are much better than others. Finding out which is best is part of the game, but the game's own Icons file gives this much away:
 
-**Food.** Apples, fish and sandwiches give you energy.
+| | Weapon | |
+| :---: | --- | --- |
+| ![](images/icons/weapon-sword.png) | Sword | Hand-to-hand combat |
+| ![](images/icons/weapon-trident.png) | Trident | Hand-to-hand combat |
+| ![](images/icons/weapon-stone.png) | Stone | Thrown a short distance |
+| ![](images/icons/weapon-axe.png) | Axe | Thrown a moderate distance |
+| ![](images/icons/weapon-bow.png) | Bow and arrows | Fired a very long distance |
 
-**Shields.** Extra protection for battle. Fighting without any isn't recommended.
+**Food.** Apples, fish and sandwiches give you some energy.
 
-**Potions.** Red potions give you energy. Green potions teleport you somewhere random in the caves.
+**Shields.** Extra protection for battle. You can carry up to five. Fighting without any isn't recommended.
+
+**Potions.** Red potions give you a lot of energy. Green potions teleport you somewhere random in the caves.
 
 **Teleports.** Magic teleports take you somewhere random, like a green potion. Staircases take you to a fixed place, often an area you can't otherwise reach.
 
