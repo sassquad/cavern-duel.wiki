@@ -1,65 +1,78 @@
-`!CavernEd` is a multitasking desktop editor for making your own caves, and for looking at the ones included with the game.
+`!CavernEd` is the cave editor that comes with Cavern Duel. It's a multitasking desktop program for designing your own caves (cave files) and looking at the ones included with the game.
 
 ![The cave editor: a screen being drawn with walls, items and a player, the Map window below it and the Game Icons window to the right](https://raw.githubusercontent.com/sassquad/cavern-duel/main/docs/images/editor.png)
 
-## Opening a cave
+## Pages in this section
 
-Double-click `!CavernEd`, then drag a cave file to its icon on the icon bar. Caves are in the game's `Screens` folder: Shift double-click `!CavenDuel` to open it. **CaveFile** is a nearly empty cave to start from.
+- **Cave Editor** (this page): starting the editor, its windows and menus, and a first cave.
+- [[Editor Icons]]: every path, item, wall, teleport and player icon, and what it does in the game.
+- [[Staircase Teleports]]: placing staircases and choosing where they lead.
+- [[Designing Caves]]: hints, tips and the rules a cave has to follow.
+- [[Saving and Sharing Caves]]: saving, playing your cave, protected caves and file types.
+- [[Cave File Format]]: what's inside a cave file, for the curious.
 
-Some of the included caves, such as Complex and MontMyrder, are protected. You can look at them, but not change or save them.
+## Starting the editor
 
-## A cave's layout
+Copy `!CavernEd` to a writable disc first. You can't save caves inside a read-only archive or on a CD-ROM.
 
-A cave is 32 screens, 8 across and 4 down. Each screen is a grid of 16 by 16 squares, and walking off one side of a screen takes you onto the next.
+Double-click `!CavernEd`. Its icon appears on the right of the icon bar.
+
+- **A new cave:** click the icon with Select.
+- **An existing cave:** drag a cave file to the icon. While the editor is running, double-clicking a cave file opens it in the editor too. (When it isn't, double-clicking a cave file starts the game.)
+
+The game's caves are in its `Screens` folder: hold Shift and double-click `!CavenDuel` to open it. **CaveFile** is a nearly empty cave to start from.
+
+If you open a cave while the current one has unsaved changes, the editor asks first.
+
+## The icon bar menu
+
+![The icon bar menu: Info, Instructions and Quit](images/editor/iconbar-menu.png)
+
+Click Menu (or Adjust) on the icon:
+
+| Item | What it does |
+| --- | --- |
+| Info | The editor's version and authors |
+| Instructions | Opens the editor's own help file |
+| Quit | Quits the editor, asking first if there are unsaved changes |
+
+![The Info window: !CavernEd, Designer for Cavern Duel, by Stephen and Graeme Scott, version 1.38](images/editor/info.png)
 
 ## The three windows
 
-**The editor window** shows the screen you're editing. Its title gives that screen's position, such as `Map (4,1)`. Select draws with the draw icon and Adjust with the erase icon. Hold either button down to keep drawing as you move the mouse; this goes around staircases and players, which need a click of their own to replace. Menu over this window has **Info** and **Save**.
+A cave is 32 screens, 8 across and 4 down. Each screen is a grid of 16 by 16 squares, and walking off one side of a screen in the game takes you onto the next.
 
-**The Map window** shows all 32 screens. Click one to edit it.
+### The editor window
 
-**The Game Icons window** has everything you can draw with. Click an icon with Select to make it the draw icon, or with Adjust to make it the erase icon. The current pair are shown at the bottom. To start with, the draw icon is a stone block and the erase icon is a grey path.
+The large window shows one screen of the cave. Its title gives that screen's position on the map: `Map (0,0)` is the bottom-left screen and `Map (7,3)` the top-right.
+
+- **Select** draws with the draw icon, and **Adjust** with the erase icon.
+- **Hold a button down** to keep drawing as you move the mouse. Staircases and players aren't drawn over this way: they need a click of their own to replace.
+- **Menu** gives **Info** and **Save** (see [[Saving and Sharing Caves]]).
+
+### The Map window
+
+The Map window shows all 32 screens as buttons, 8 across and 4 down, with the bottom-left one being screen (0,0). Click one to show it in the editor window. The button for the screen you're on stays pressed in.
+
+### The Game Icons window
 
 ![The Game Icons window](images/game-icons.png)
 
-## The icons
+Everything you can draw with, in groups: paths, items, walls, teleports and players. Click an icon with **Select** to make it the draw icon, or with **Adjust** to make it the erase icon. The pair you're using are shown at the bottom, next to **Draw** and **Erase**. To start with, the draw icon is a stone wall and the erase icon is a grey path. [[Editor Icons]] describes each one.
 
-**Path icons**, from left to right, going down:
+This window is replaced by the staircase window while you set a [[staircase's destination|Staircase Teleports]].
 
-| Icon | |
-| --- | --- |
-| Grey path | An ordinary path |
-| Grey paved | An ordinary path |
-| Brown tile | An ordinary, but prettier, path |
-| Purple path | Nothing is placed on it at random, so it stays bare |
-| Disguised path | Looks like a wall, but isn't |
-| Null path | Nothing at all is placed on it. Use it to fill the space around oddly shaped caves, so that items and teleports can't land out of reach. Complex and MontMyrder use it |
+## Your first cave
 
-**Item icons**: shield, apple, fish, sandwich, red potion (energy) and green potion (random teleport). Weapons aren't drawn in the editor; the game scatters them itself.
+1. Click the editor's icon for a new cave, or open **CaveFile**.
+2. Draw walls round your paths with Select, and rub out mistakes with Adjust.
+3. Click other screens in the Map window to carry on there. Leave gaps in the walls between screens, or players won't get from one to the next.
+4. Place the two players: click a player icon, then click a plain grey path square. Put them far apart.
+5. Add a few staircases, if you like, and set where each leads.
+6. Save the cave into the game's `Screens` folder, then choose it with **Load cave** on the game's main menu, and play it.
 
-**Wall icons**: four walls, which all act the same.
+## Problems
 
-**Teleports**: a magic teleport, which takes you somewhere random, and a staircase, which takes you to a place you choose.
-
-**Players**: where each player starts. There can only be one of each, so placing one again moves it. Put them as far apart as you can: it's more fun finding each other.
-
-## Setting a staircase's destination
-
-1. Place the staircase, and keep it as the draw icon.
-2. Double-click the staircase. The Game Icons window is replaced by one showing the destination, and a purple cursor in the editor window marks it.
-3. Click in the editor window to move the destination, or use the arrows in the window. You can choose another screen in the Map window.
-4. Click **OK** to keep it, or **Cancel** to put it back where it was. The destination must be on a path; if it isn't, the editor says so and lets you try again.
-
-## Design tips
-
-- Save your work often.
-- Don't make many single squares enclosed in stone. A teleport could send a player there.
-- Make bonus rooms, full of goodies, hard to reach. Complex is a good example.
-- A wall around the outside of your cave isn't needed: since version 1.43 the edge of the cave stops players and shots, as a wall does. Older versions of the game return to the desktop if a player walks off the edge.
-- Playtest your cave. The editor can't spot every mistake.
-
-## Playing your cave
-
-Save it into the game's `Screens` folder and choose it with **Load cave** on the game's main menu, or drag it to the game's icon on the icon bar. To play it on two machines, only the host needs it; the cave is sent to the other player.
-
-Caves you make are yours to share, but not to sell.
+- **The editor is slow to redraw** if you drag another window across the editor window. Try not to, on older machines especially.
+- **Changing screen mode while it's running** can upset the icons' appearance on some machines. It's untidy but harmless.
+- **The editor can't spot every mistake** in a design. Playtest your caves.
